@@ -1,0 +1,19 @@
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>استاذ محمد عبد الرحيم</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div class="card"><h1>الأستاذ محمد عبد الرحيم</h1></div>
+    <p class="subject">مدرس مادة العلوم ثانوي  واعدادي</p>
+    <div class="info"><p>المكان :سوهاج</p>
+    <p>تواصل <span id="phone">01095005288</span></p>
+    </div>
+
+    <button 
+    onclick="showMessage()">تواصل الاْن</button>
+    <script src="script.js"></script>
+</body>
+</html>
